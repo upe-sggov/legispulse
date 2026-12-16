@@ -2104,12 +2104,12 @@
     "table": "dim_calendario",
     "legislatura": null,
     "path": "data/normalized/dim_calendario/part.parquet",
-    "rows": 19227,
+    "rows": 19229,
     "columns": 14,
     "source_file": null,
     "source_sha256": null,
     "normalizer": "05_build_dim_calendario.py",
-    "generated_at": "2026-12-14T21:51:33.184579Z"
+    "generated_at": "2026-12-16T01:19:54.559819Z"
   },
   {
     "table": "diploma_iniciativas",
@@ -5173,12 +5173,12 @@
     "table": "intervencoes",
     "legislatura": "17",
     "path": "data/normalized/intervencoes/_legislatura=17/part.parquet",
-    "rows": 731,
+    "rows": 8952,
     "columns": 51,
     "source_file": "data/raw/17/intervencoes.json",
-    "source_sha256": "3a927eb082a6e48b204b15a4f51dee9cc42503022ede659ac29d2847bcca69ed",
+    "source_sha256": "485ce8b7aed202d1732142f12b0ce8ab5e6e196f0e3f1aba489d01db7c5d1a70",
     "normalizer": "03_normalize_intervencoes.py",
-    "generated_at": "2026-12-14T21:51:24.219597Z"
+    "generated_at": "2026-12-16T01:19:49.638772Z"
   },
   {
     "table": "orcamento_do_estado",
