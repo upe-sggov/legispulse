@@ -1911,7 +1911,7 @@
     "source_file": "data/raw/17/atividade_dos_deputados.json",
     "source_sha256": "13e0914112a7487ec51ddea0f639ca356cfd55ee6d7bead10df47efe7c892f35",
     "normalizer": "03_normalize_atividade_dos_deputados.py",
-    "generated_at": "2026-12-26T11:22:28.485332Z"
+    "generated_at": "2026-12-27T11:31:16.697391Z"
   },
   {
     "table": "deputados",
@@ -2098,18 +2098,18 @@
     "source_file": "data/raw/17/atividade_dos_deputados.json",
     "source_sha256": "13e0914112a7487ec51ddea0f639ca356cfd55ee6d7bead10df47efe7c892f35",
     "normalizer": "03_normalize_atividade_dos_deputados.py",
-    "generated_at": "2026-12-26T11:22:28.472100Z"
+    "generated_at": "2026-12-27T11:31:16.688760Z"
   },
   {
     "table": "dim_calendario",
     "legislatura": null,
     "path": "data/normalized/dim_calendario/part.parquet",
-    "rows": 19239,
+    "rows": 19240,
     "columns": 14,
     "source_file": null,
     "source_sha256": null,
     "normalizer": "05_build_dim_calendario.py",
-    "generated_at": "2026-12-26T11:22:32.717246Z"
+    "generated_at": "2026-12-27T11:31:19.670298Z"
   },
   {
     "table": "diploma_iniciativas",
@@ -4133,7 +4133,7 @@
     "source_file": "data/raw/17/iniciativas.json",
     "source_sha256": "eb4afae76c99457cf85f13a19cbbf769a0b99dffaeaf9f27b0d6fe8b6b0e0ed7",
     "normalizer": "03_normalize_iniciativas.py",
-    "generated_at": "2026-12-26T11:22:26.765365Z"
+    "generated_at": "2026-12-27T11:31:15.601114Z"
   },
   {
     "table": "iniciativa_autores_deputados",
@@ -4309,7 +4309,7 @@
     "source_file": "data/raw/17/iniciativas.json",
     "source_sha256": "eb4afae76c99457cf85f13a19cbbf769a0b99dffaeaf9f27b0d6fe8b6b0e0ed7",
     "normalizer": "03_normalize_iniciativas.py",
-    "generated_at": "2026-12-26T11:22:26.718846Z"
+    "generated_at": "2026-12-27T11:31:15.569916Z"
   },
   {
     "table": "iniciativa_autores_gp",
@@ -4485,7 +4485,7 @@
     "source_file": "data/raw/17/iniciativas.json",
     "source_sha256": "eb4afae76c99457cf85f13a19cbbf769a0b99dffaeaf9f27b0d6fe8b6b0e0ed7",
     "normalizer": "03_normalize_iniciativas.py",
-    "generated_at": "2026-12-26T11:22:26.727826Z"
+    "generated_at": "2026-12-27T11:31:15.575337Z"
   },
   {
     "table": "iniciativa_eventos",
@@ -4661,7 +4661,7 @@
     "source_file": "data/raw/17/iniciativas.json",
     "source_sha256": "eb4afae76c99457cf85f13a19cbbf769a0b99dffaeaf9f27b0d6fe8b6b0e0ed7",
     "normalizer": "03_normalize_iniciativas.py",
-    "generated_at": "2026-12-26T11:22:26.754908Z"
+    "generated_at": "2026-12-27T11:31:15.594825Z"
   },
   {
     "table": "iniciativa_peticoes",
@@ -4837,7 +4837,7 @@
     "source_file": "data/raw/17/iniciativas.json",
     "source_sha256": "eb4afae76c99457cf85f13a19cbbf769a0b99dffaeaf9f27b0d6fe8b6b0e0ed7",
     "normalizer": "03_normalize_iniciativas.py",
-    "generated_at": "2026-12-26T11:22:26.774310Z"
+    "generated_at": "2026-12-27T11:31:15.606269Z"
   },
   {
     "table": "iniciativas",
@@ -5013,7 +5013,7 @@
     "source_file": "data/raw/17/iniciativas.json",
     "source_sha256": "eb4afae76c99457cf85f13a19cbbf769a0b99dffaeaf9f27b0d6fe8b6b0e0ed7",
     "normalizer": "03_normalize_iniciativas.py",
-    "generated_at": "2026-12-26T11:22:26.704937Z"
+    "generated_at": "2026-12-27T11:31:15.561262Z"
   },
   {
     "table": "intervencoes",
@@ -5178,7 +5178,7 @@
     "source_file": "data/raw/17/intervencoes.json",
     "source_sha256": "bfe11eb1b5ef9f664b8a216eb9e9fa625ea9029d296afaaa3fa907d2a9c6b4db",
     "normalizer": "03_normalize_intervencoes.py",
-    "generated_at": "2026-12-26T11:22:26.098472Z"
+    "generated_at": "2026-12-27T11:31:15.176806Z"
   },
   {
     "table": "orcamento_do_estado",
